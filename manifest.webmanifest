@@ -1,17 +1,1 @@
-{
-  "id": "/pestebni-prace/",
-  "name": "Pěstební evidence",
-  "short_name": "Pěstební práce",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#164b32",
-  "theme_color": "#16432e",
-  "icons": [
-    {
-      "src": "icon-pest.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"id": "/pestebni-prace/", "name": "Pěstební evidence", "short_name": "Pěstební práce", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#164b32", "theme_color": "#16432e", "icons": [{"src": "icon-pest.svg", "sizes": "any", "type": "image/svg+xml"}]}
